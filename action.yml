@@ -1,0 +1,21 @@
+name: "Blender Server Generate"
+description: "GitHub Action that mimics the Blender server-generate
+  command to create a static extensions repository"
+author: "Kyra Rae"
+inputs:
+  repo-dir:
+    description: "Path to the directory which contains the extensions"
+    default: "./"
+runs:
+  using: "composite"
+  steps:
+    - name: Setup Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: 3.13
+
+    - name: Build extensions index
+      run: |
+        python3 ${{ github.action_path }}/server-generate.py \
+          --repo-dir ${{ inputs.repo-dir }}
+      shell: bash
