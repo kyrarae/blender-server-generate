@@ -2,7 +2,7 @@
 
 GitHub Action that mimics the Blender server-generate command to create a static extensions repository.
 
-> **⚠️ Note:** Currently, the Python script responsible for generating the repository index has not the same features as the internal Blender command. See [Features](#features) for more information.
+> **⚠️ Note:** Currently, the Python script responsible for generating the repository index does not have the same features as the internal Blender command. See [Features](#features) for more information.
 
 ## Description
 
@@ -14,7 +14,7 @@ A Python script parses the internal `blender_manifest.toml` of each zip file to 
 
 ### `repo-dir`
 
-**Description**: Path to the directory which contains the extensions.
+**Description**: Path to the directory which contains the extensions.  
 **Default**: `'./'` (current directory)
 
 ## Usage
