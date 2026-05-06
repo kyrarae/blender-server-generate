@@ -32,7 +32,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate Extensions Index
-        uses: kyrarae/blender-server-generate@main
+        uses: kyrarae/blender-server-generate@v1
         with:
           repo-dir: './'
 ```
